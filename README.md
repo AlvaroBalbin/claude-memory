@@ -6,6 +6,10 @@ Not a framework, not a product, and not a theory of agent memory. It is my real 
 
 I put it up because a couple of people asked how I do it and sending the repo was easier than explaining it in a DM. Take what is useful, ignore the rest, none of it is precious.
 
+![the doctor catching a thread that went stale](assets/demo.gif)
+
+That is the health check. One command, and it flags the thread that has gone stale, any dead link, any file in the wrong place. That script is the whole reason this stays usable at 500 files instead of rotting like a giant CLAUDE.md.
+
 ## the problem
 
 Claude Code forgets everything the moment a session ends. So you do one of two things:
